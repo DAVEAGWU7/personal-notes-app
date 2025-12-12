@@ -5,7 +5,7 @@ Built using **Django** and **Django REST Framework** as part of the ALX Backend 
 
 ---
 
-## 🚀 Features
+##  Features
 - User registration & login  
 - JWT-based authentication  
 - Create, update, delete notes  
@@ -25,16 +25,16 @@ Built using **Django** and **Django REST Framework** as part of the ALX Backend 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ---
 
-## 📌 ERD & API Endpoints
+##  ERD & API Endpoints
 See the Capstone Part 2 Google Doc submission.
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### 1. Clone the repo
 git clone https://github.com/DAVEAGWU7/personal-notes-app.git
@@ -60,10 +60,10 @@ python manage.py runserver
 
 ---
 
-## 🔗 API Base URL (Local)
+##  API Base URL (Local)
 http://127.0.0.1:8000/
 
 ---
 
-## ✨ Author
+##  Author
 **David Agwu**
